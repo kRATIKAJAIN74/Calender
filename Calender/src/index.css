@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap');
+
+:root {
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+
+  --bg-main: #f5f1ea;
+  --bg-ambient:
+    radial-gradient(circle at 12% 10%, rgba(255, 220, 162, 0.48), transparent 35%),
+    radial-gradient(circle at 92% 90%, rgba(109, 156, 255, 0.25), transparent 35%),
+    linear-gradient(160deg, #f8f4ee 0%, #f4efe6 45%, #efe8de 100%);
+
+  --panel-bg: rgba(255, 255, 255, 0.88);
+  --line-soft: rgba(102, 89, 79, 0.18);
+
+  --text-main: #2f2923;
+  --text-muted: #6a6258;
+  --text-faint: #aca296;
+
+  --button-bg: rgba(255, 255, 255, 0.78);
+  --button-hover: rgba(255, 255, 255, 0.98);
+  --input-bg: rgba(255, 255, 255, 0.75);
+
+  --accent-strong: #8b482e;
+  --accent-mid: #c4783d;
+  --accent-soft: rgba(196, 120, 61, 0.18);
+  --accent-soft-strong: rgba(196, 120, 61, 0.28);
+
+  --today-outline: rgba(101, 64, 228, 0.45);
+  --weekend-bg: rgba(226, 112, 67, 0.08);
+  --weekend-label: #bf5b2d;
+
+  --elevation-soft:
+    0 8px 24px rgba(57, 45, 38, 0.12),
+    0 2px 8px rgba(57, 45, 38, 0.08);
+  --elevation-float: 0 10px 18px rgba(95, 60, 40, 0.2);
+}
+
+:root[data-theme='dark'] {
+  --bg-main: #121315;
+  --bg-ambient:
+    radial-gradient(circle at 10% 0%, rgba(190, 105, 45, 0.24), transparent 35%),
+    radial-gradient(circle at 95% 100%, rgba(85, 105, 204, 0.32), transparent 35%),
+    linear-gradient(170deg, #16181d 0%, #121317 45%, #0d0f12 100%);
+
+  --panel-bg: rgba(22, 24, 30, 0.82);
+  --line-soft: rgba(220, 214, 201, 0.13);
+
+  --text-main: #f3eee6;
+  --text-muted: #b5afa6;
+  --text-faint: #6e6a63;
+
+  --button-bg: rgba(28, 31, 40, 0.7);
+  --button-hover: rgba(40, 44, 56, 0.95);
+  --input-bg: rgba(19, 22, 29, 0.72);
+
+  --accent-strong: #ffb37f;
+  --accent-mid: #e0824f;
+  --accent-soft: rgba(224, 130, 79, 0.25);
+  --accent-soft-strong: rgba(224, 130, 79, 0.35);
+
+  --today-outline: rgba(137, 126, 255, 0.64);
+  --weekend-bg: rgba(224, 130, 79, 0.14);
+  --weekend-label: #ffba89;
+
+  --elevation-soft:
+    0 10px 30px rgba(0, 0, 0, 0.36),
+    0 2px 8px rgba(0, 0, 0, 0.3);
+  --elevation-float: 0 10px 18px rgba(0, 0, 0, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background: var(--bg-main);
+  background-image: var(--bg-ambient);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
